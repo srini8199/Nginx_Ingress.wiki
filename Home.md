@@ -53,7 +53,43 @@ The output asks you to configure your HTTPS settings. Enter your email address a
 In Network Security Group add an Inbound rule with Allow all HTTPS traffic on port 443 
 Enter Domain url in browser, the connection is secured.
 
-Steps for 
+Steps for installing Nginx Ingress Controller, Ingress, and cert-manager
+1. Create a cluster in aks
+Installing Nginx Ingress Controller
+Create all yaml file in one name space
+Yaml file: https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
+1. kubectl create -f <file name>
+Exposing Nginx Ingress Controller using Load Balancer the file is there in yaml file
+Validate the Nginx Ingress Controller
+2. kubectl get pods
+3. kubectl get services
+Exposing services using Nginx Ingress controller 
+
+Access pod using https
+1. In Azure aks, go to Networking>enable http application routing and save
+2. Installing cert-manager
+Yaml file  https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml
+kubectl create -f <file name>
+Check pods are created
+kubectl get pods
+3. Create Cluster Issuer
+yaml file in Reference link
+In file provide Email id
+kubectl create -f <file name>
+
+4. Create a Domain name service Record set.
+Create an Ingress kind, yaml file in Reference link, In file provide Domain url
+kubectl create -f <file name>
+Create a sample application pod, the yaml file are there in Reference link
+Create a service for sample application
+kubectl create -f <file name>
+Create deployment for sample application
+kubectl create -f <file name>
+Get Ingress king IP address 
+kubectl get Ingress
+In Domain name service provide the ip and save
+Enter Domain url in browser the connection is secured.
+
 
 
 
