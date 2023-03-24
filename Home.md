@@ -1,0 +1,66 @@
+Steps for accessing Nginx via http and https. These steps are for Ubuntu 20.04 os
+Prerequisites.
+1. Ubuntu vm
+2. A user with sudo or root privileges
+3. Access to Terminal window/ Command line (click Activities > Search > type Terminal)
+
+Installing Nginx on ubuntu vm
+1. Update Software Repositories
+sudo apt-get update
+2. Install Nginx From Ubuntu Repositories
+sudo apt-get install nginx
+3. Verify the Installation
+nginx -v
+4. checking the status of the Nginx service:
+sudo systemctl status nginx
+5. If Nginx is not running, use the following command to launch the Nginx service:
+sudo systemctl start nginx
+6. To set Nginx to load when the system starts, enter the following:
+sudo systemctl enable nginx
+7. To stop the Nginx service, enter the following:
+sudo systemctl stop nginx
+8. To prevent Nginx from loading when the system boots:
+sudo systemctl disable nginx
+9. To reload the Nginx service (used to apply configuration changes)
+sudo systemctl reload nginx
+10. For a hard restart of Nginx:
+sudo systemctl restart nginx
+11. Allow Nginx Traffic
+Start by displaying the available Nginx profiles:
+sudo ufw app list
+12. To grant Nginx access through the default Ubuntu firewall
+sudo ufw allow 'nginx http'
+13. Refresh the firewall settings by entering:
+sudo ufw reload
+14. For encrypted (https) traffic, enter: 
+sudo ufw allow 'nginx https'
+15. To allow both,
+sudo ufw allow 'nginx full'
+Access Nginx via http
+Create a Domain name service record set in azure by entering the public ip address and domain name
+1. First add a inbound rule Allow all http traffic port 80 in Network Security Group in Azure
+Enter the domain url in browser
+Accessing Nginx via HTTPS
+1. Install Certbot
+sudo apt install certbot python3-certbot-nginx
+2. Check Nginx Configuration
+sudo nano /etc/nginx/sites-available/example.com
+locate the server_name directive and make sure it is set to your domain name. As you want to include the domain name with and without the www. prefix,
+server_name <example.com> <www.example.com>
+3. Obtain the SSL/TLS Certificate
+sudo certbot --nginx -d example.com -d www.example.com
+The output asks you to configure your HTTPS settings. Enter your email address and agree to the terms of service to continue.
+In Network Security Group add an Inbound rule with Allow all HTTPS traffic on port 443 
+Enter Domain url in browser, the connection is secured.
+
+Steps for 
+
+
+
+
+
+
+
+
+
+
