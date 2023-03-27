@@ -94,7 +94,11 @@ Enter Domain url in browser the connection is secured.
 Reference Links.
 1. https://phoenixnap.com/kb/how-to-install-nginx-on-ubuntu-20-04
 2. https://platform9.com/learn/v1.0/tutorials/nginix-controller-via-yaml
-3. https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml
+3. https://cloud.yandex.com/en/docs/managed-kubernetes/tutorials/ingress-cert-manager#install-certs-manager
+
+Reference Yaml files.
+1. https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
+2. https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml
 
 
 
