@@ -1,8 +1,8 @@
-Steps for accessing Nginx via http and https. These steps are for Ubuntu 20.04 os
+Steps for accessing Nginx via http and https. These steps are for Ubuntu 20.04
 Prerequisites.
 1. Ubuntu vm
 2. A user with sudo or root privileges
-3. Access to Terminal window/ Command line (click Activities > Search > type Terminal)
+3. Access to Terminal window/ Command line
 
 Installing Nginx on ubuntu vm
 1. Update Software Repositories
@@ -63,7 +63,6 @@ Exposing Nginx Ingress Controller using Load Balancer the file is there in yaml 
 Validate the Nginx Ingress Controller
 2. kubectl get pods
 3. kubectl get services
-Exposing services using Nginx Ingress controller 
 
 Access pod using https
 1. In Azure aks, go to Networking>enable http application routing and save
@@ -89,7 +88,6 @@ Get Ingress king IP address
 kubectl get Ingress
 In Domain name service provide the ip and save
 Enter Domain url in browser the connection is secured.
-
 
 
 
