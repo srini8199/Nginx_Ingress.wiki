@@ -57,7 +57,8 @@ Steps for installing Nginx Ingress Controller, Ingress, and cert-manager
 1. Create a cluster in aks
 Installing Nginx Ingress Controller
 Create all yaml file in one name space
-Yaml file: https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
+Yaml file link: 
+https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
 1. kubectl create -f <file name>
 Exposing Nginx Ingress Controller using Load Balancer the file is there in yaml file
 Validate the Nginx Ingress Controller
@@ -67,7 +68,8 @@ Validate the Nginx Ingress Controller
 Access pod using https
 1. In Azure aks, go to Networking>enable http application routing and save
 2. Installing cert-manager
-Yaml file  https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml
+Yaml file link:
+https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml
 kubectl create -f <file name>
 Check pods are created
 kubectl get pods
@@ -88,6 +90,11 @@ Get Ingress king IP address
 kubectl get Ingress
 In Domain name service provide the ip and save
 Enter Domain url in browser the connection is secured.
+
+Reference Links.
+1. https://phoenixnap.com/kb/how-to-install-nginx-on-ubuntu-20-04
+2. https://platform9.com/learn/v1.0/tutorials/nginix-controller-via-yaml
+3. https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml
 
 
 
