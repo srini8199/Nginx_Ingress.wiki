@@ -6,6 +6,7 @@ Steps to give access to Database dump file to any Developer.
 
 Once we get answer to these questions,
 To get access to container
+
 4. We need to go to Azure and find related Storage Account, select storage account, select networking, add your IP in address range and save
 5. Download the zip file
 select container, select required zip file
