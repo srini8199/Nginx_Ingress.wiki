@@ -1,10 +1,11 @@
-Steps for accessing Nginx via http and https. These steps are for Ubuntu 20.04
-Prerequisites.
+# Steps for accessing Nginx via http and https. These steps are for Ubuntu 20.04
+
+## Prerequisites.
 1. Ubuntu vm
 2. A user with sudo or root privileges
 3. Access to Terminal window/ Command line
 
-Installing Nginx on ubuntu vm
+## Installing Nginx on ubuntu vm
 1. Update Software Repositories
 sudo apt-get update
 2. Install Nginx From Ubuntu Repositories
