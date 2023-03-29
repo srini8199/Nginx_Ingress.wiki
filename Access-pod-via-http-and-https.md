@@ -1,5 +1,5 @@
-# Steps for accessing Nginx via http and https. These steps are for Ubuntu 20.04
-
+## Steps for accessing Nginx via http and https. These steps are for Ubuntu 20.04
+## Installing Nginx on a vm and accessing it via http and https
 ## Prerequisites.
 1. Ubuntu vm
 2. A user with sudo or root privileges
@@ -69,7 +69,7 @@ Start by displaying the available Nginx profiles:
 
 ### Access Nginx via http
 
-Create a Domain name service record set in azure by entering the public ip address and domain name
+Create a Domain name service record set in azure by entering the public ip address of the vm and domain name
 1. First add a inbound rule Allow all http traffic port 80 in Network Security Group in Azure
 
 ### Enter the domain url in browser
@@ -150,7 +150,9 @@ spec:
         ingress:
           class: nginx
 `
+
 In Yaml file provide your Email id
+
 To create Cluster Issuer `kubectl create -f <file name>`
 
 4. Create a Domain name service Record set.
@@ -179,12 +181,14 @@ spec:
               name: app
               port:
                 number: 80`
+
 In yaml file provide your Domain url
 
 To create Ingress Kind `kubectl create -f <file name>`
 
 Create a sample application pod,
 Application Deployment file
+
 `apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -206,9 +210,11 @@ spec:
         image: nginx:latest
         ports:
         - containerPort: 80`
+
 Create sample application deployment `kubectl create -f <file name>`
 
 Create a service for sample application
+
 `apiVersion: v1
 kind: Service
 metadata:
@@ -233,14 +239,17 @@ Enter Domain url in browser the connection is secured.
 
 Reference Links.
 
-`1. https://phoenixnap.com/kb/how-to-install-nginx-on-ubuntu-20-04
-2. https://platform9.com/learn/v1.0/tutorials/nginix-controller-via-yaml
-3. https://cloud.yandex.com/en/docs/managed-kubernetes/tutorials/ingress-cert-manager#install-certs-manager`
+`1. https://phoenixnap.com/kb/how-to-install-nginx-on-ubuntu-20-04`
+
+`2. https://platform9.com/learn/v1.0/tutorials/nginix-controller-via-yaml`
+
+`3. https://cloud.yandex.com/en/docs/managed-kubernetes/tutorials/ingress-cert-manager#install-certs-manager`
 
 Reference Yaml files.
 
-`1. https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
-2. https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml`
+`1. https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml`
+
+`2. https://github.com/jetstack/cert-manager/releases/download/v1.9.1/cert-manager.yaml`
 
 
 
