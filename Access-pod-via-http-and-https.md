@@ -96,7 +96,7 @@ In Network Security Group add an Inbound rule with Allow all HTTPS traffic on po
 
 Enter Domain url in browser, the connection is secured.
 
-## Steps for installing Nginx Ingress Controller, Ingress, and cert-manager
+# Steps for installing Nginx Ingress Controller, Ingress, and cert-manager
 
 1. Create a cluster in aks
 
