@@ -1,4 +1,4 @@
-Steps to give access to Database dump file to any Developer.
+## Steps to share Database dump file with developers.
 
 1. When Developer is asking for Database dump file, we need to ask two questions to developer.
 2. Which Environment do you need?
