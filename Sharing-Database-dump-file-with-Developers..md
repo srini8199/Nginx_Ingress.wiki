@@ -6,7 +6,7 @@
 After getting answer to those questions,
 ### Access to storage account and container
 ### These steps we have to do in Azure portal
-1. Go to Azure and find Storage account
+1. Login to Azure and find Storage account
 
    For each environment there will be one Storage account for Database backup, we need to select correct Environment storage account.
 2. Select Networking, In Firewall add your computer IP address and save.
